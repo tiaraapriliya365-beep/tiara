@@ -1,0 +1,10 @@
+<! DOCTYPE html>
+<html>
+</head>
+    <title> Halaman web sederhana </title>
+</head> 
+<body>
+     <h1> Halo, dunia! </h1>
+    <p> ini adalah paragraf pertama saya. </p>
+</body> 
+</html>
